@@ -2,7 +2,9 @@
 
 Open a PDF, Markdown or text file and ask it questions, with the language model running inside your browser instead of on a server.
 
-**Live demo:** coming soon
+**[Open the live demo](https://ashery-mbj.netlify.app)** (no account or API key needed)
+
+![Ashery answering a question about a sample brief, with the matching section highlighted](docs/screenshot.png)
 
 ## How it works
 

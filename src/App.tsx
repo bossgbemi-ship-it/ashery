@@ -143,7 +143,10 @@ export function App() {
         />
       </main>
       <footer className="flex flex-wrap justify-between gap-x-6 border-t bg-panel px-4 py-2.5 text-xs text-soft sm:px-6">
-        <a href="https://madebyjoseph.com" className="hover:text-ink">Made by Joseph <span aria-hidden>♥</span></a>
+        <span className="flex gap-5">
+          <a href="https://madebyjoseph.com" className="hover:text-ink">Made by Joseph <span aria-hidden>♥</span></a>
+          <a href="https://github.com/bossgbemi-ship-it/ashery" className="underline decoration-line underline-offset-4 hover:text-ink">See the code</a>
+        </span>
         <span className="font-mono sm:hidden">{runtime ?? 'Model not loaded'}</span>
       </footer>
     </div>
